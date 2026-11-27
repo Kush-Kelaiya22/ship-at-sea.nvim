@@ -15,8 +15,8 @@ set background=dark
 let g:colors_name = 'ship-at-sea'
 
 " Core UI
-hi Normal         guifg=#eaeaea guibg=#070707 ctermfg=255 ctermbg=232 gui=NONE cterm=NONE
-hi NormalNC       guifg=#eaeaea guibg=#070707 ctermfg=255 ctermbg=232 gui=NONE cterm=NONE
+hi Normal         guifg=#d4be98 guibg=#070707 ctermfg=187 ctermbg=232 gui=NONE cterm=NONE
+hi NormalNC       guifg=#d4be98 guibg=#070707 ctermfg=187 ctermbg=232 gui=NONE cterm=NONE
 hi VertSplit      guifg=#231e1a guibg=#070707 ctermfg=235 ctermbg=232 gui=NONE cterm=NONE
 hi Cursor         guifg=#070707 guibg=#eaeaea ctermfg=232 ctermbg=255 gui=NONE cterm=NONE
 hi lCursor        guifg=#070707 guibg=#eaeaea ctermfg=232 ctermbg=255 gui=NONE cterm=NONE
@@ -87,11 +87,16 @@ hi Label          guifg=#89b482 ctermfg=108 gui=NONE cterm=NONE
 hi Operator       guifg=#e78a4e ctermfg=173 gui=NONE cterm=NONE
 hi Keyword        guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
 hi Exception      guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
-hi PreProc        guifg=#89b482 ctermfg=108 gui=NONE cterm=NONE
-hi Include        guifg=#89b482 ctermfg=108 gui=NONE cterm=NONE
-hi Define         guifg=#89b482 ctermfg=108 gui=NONE cterm=NONE
+hi PreProc        guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
+hi Include        guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
+hi Define         guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
 hi Macro          guifg=#d3869b ctermfg=175 gui=NONE cterm=NONE
-hi PreCondit      guifg=#89b482 ctermfg=108 gui=NONE cterm=NONE
+hi PreCondit      guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
+hi cPreProc       guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
+hi cPreCondit     guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
+hi cPreConditMatch guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
+hi cDefine        guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
+hi cInclude       guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
 hi Type           guifg=#7daea3 ctermfg=109 gui=NONE cterm=NONE
 hi StorageClass   guifg=#e78a4e ctermfg=173 gui=NONE cterm=NONE
 hi Structure      guifg=#e78a4e ctermfg=173 gui=NONE cterm=NONE
