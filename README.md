@@ -1,6 +1,6 @@
 # ship-at-sea.nvim
 
-A high-contrast, matte-black Neovim colorscheme ported directly from **Sailor At Sea / Ship at Sea** (`rikkarth.ship-at-sea`) for VS Code. Works out of the box with **any Neovim plugin manager** (`lazy.nvim`, `packer.nvim`, `vim-plug`, `mini.deps`), **LazyVim**, **NvChad (`base46`)**, and **`lualine.nvim`**.
+A high-contrast, matte-black **Vim & Neovim** colorscheme ported directly from **Sailor At Sea / Ship at Sea** (`rikkarth.ship-at-sea`) for VS Code. Works out of the box with **any Vim or Neovim plugin manager** (`vim-plug`, `lazy.nvim`, `packer.nvim`, `mini.deps`), **LazyVim**, **NvChad (`base46`)**, and **`lualine.nvim`**.
 
 ## Inspiration & Credits
 - **Sailor At Sea (VS Code)** by [rikkarth](https://github.com/rikkarth/ship-at-sea) — exact UI & syntax palette source
@@ -98,10 +98,13 @@ use({
 })
 ```
 
-### `vim-plug`
+### `vim-plug` (Classic Vim & Neovim)
 ```vim
+call plug#begin()
 Plug 'Kush-Kelaiya22/ship-at-sea.nvim'
-" After plug#end():
+call plug#end()
+
+set termguicolors
 colorscheme ship-at-sea
 ```
 
