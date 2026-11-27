@@ -85,7 +85,7 @@ A high-contrast, matte-black Neovim colorscheme ported directly from **Sailor At
    :Lazy sync
    :lua require("base46").load_all_highlights()
    ```
-   *(Optional: to include `ship_at_sea` in `<leader>th`, add a 1-line file `lua/themes/ship_at_sea.lua` in your NvChad config returning `require("themes.ship_at_sea")`.)*
+   `ship_at_sea` will also appear automatically in NvChad's `<leader>th` theme picker.
 
 ### `packer.nvim`
 ```lua
