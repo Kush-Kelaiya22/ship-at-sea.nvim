@@ -127,7 +127,7 @@ M.type = "dark"
 
 local ok, base46 = pcall(require, "base46")
 if ok then
-  M = base46.override_theme(M, "ship_at_sea")
+  M = base46.override_theme(M, "ship-at-sea")
 end
 
 return M

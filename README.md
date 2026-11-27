@@ -77,7 +77,7 @@ A high-contrast, matte-black Neovim colorscheme ported directly from **Sailor At
 2. Set the theme in `lua/chadrc.lua`:
    ```lua
    M.base46 = {
-     theme = "ship_at_sea",
+     theme = "ship-at-sea",
    }
    ```
 3. Sync & compile highlights in Neovim:
@@ -85,7 +85,7 @@ A high-contrast, matte-black Neovim colorscheme ported directly from **Sailor At
    :Lazy sync
    :lua require("base46").load_all_highlights()
    ```
-   `ship_at_sea` will also appear automatically in NvChad's `<leader>th` theme picker.
+   `ship-at-sea` will also appear automatically in NvChad's `<leader>th` theme picker.
 
 ### `packer.nvim`
 ```lua

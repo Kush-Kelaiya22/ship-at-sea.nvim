@@ -1,4 +1,4 @@
--- Auto-register `ship_at_sea` in NvChad's <leader>th theme picker without
+-- Auto-register `ship-at-sea` in NvChad's <leader>th theme picker without
 -- requiring users to create a manual file in stdpath("config")/lua/themes/.
 local function register_nvchad_theme()
   local ok, nv_utils = pcall(require, "nvchad.utils")
@@ -13,8 +13,8 @@ local function register_nvchad_theme()
   local orig_list_themes = nv_utils.list_themes
   nv_utils.list_themes = function(...)
     local themes = orig_list_themes(...)
-    if type(themes) == "table" and not vim.tbl_contains(themes, "ship_at_sea") then
-      table.insert(themes, "ship_at_sea")
+    if type(themes) == "table" and not vim.tbl_contains(themes, "ship-at-sea") then
+      table.insert(themes, "ship-at-sea")
       table.sort(themes)
     end
     return themes
