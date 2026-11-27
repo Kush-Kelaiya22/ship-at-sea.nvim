@@ -73,7 +73,7 @@ function M.get(opts)
     Comment = { fg = syn.comment, italic = comment_italic },
     SpecialComment = { fg = syn.comment, italic = comment_italic, bold = true },
     Constant = { fg = syn.purple },
-    String = { fg = syn.green == nil and syn.yellow or syn.yellow },
+    String = { fg = syn.yellow },
     Character = { fg = syn.purple },
     Number = { fg = syn.purple },
     Boolean = { fg = syn.purple },
@@ -259,10 +259,80 @@ function M.get(opts)
     LazyH1 = { fg = ui.bg, bg = ui.accent, bold = true },
     LazyButton = { fg = ui.fg, bg = ui.bg_highlight },
     LazyButtonActive = { fg = ui.bg, bg = ui.accent, bold = true },
-  }
 
-  -- Fix String color explicitly to #d8a657
-  hl.String = { fg = syn.yellow }
+    -- Neo-tree
+    NeoTreeNormal = { fg = ui.fg_muted, bg = ui.bg },
+    NeoTreeNormalNC = { fg = ui.fg_muted, bg = ui.bg },
+    NeoTreeDirectoryName = { fg = ui.fg },
+    NeoTreeDirectoryIcon = { fg = ui.accent },
+    NeoTreeRootName = { fg = ui.accent, bold = true },
+    NeoTreeFileNameOpened = { fg = ui.accent },
+    NeoTreeGitAdded = { fg = ui.gold },
+    NeoTreeGitModified = { fg = ui.accent },
+    NeoTreeGitDeleted = { fg = ui.error },
+    NeoTreeGitIgnored = { fg = ui.fg_ignored },
+    NeoTreeIndentMarker = { fg = ui.border },
+
+    -- blink.cmp
+    BlinkCmpMenu = { fg = ui.fg, bg = ui.bg_highlight },
+    BlinkCmpMenuBorder = { fg = ui.accent, bg = ui.bg_highlight },
+    BlinkCmpMenuSelection = { fg = ui.fg, bg = ui.bg_list, bold = true },
+    BlinkCmpLabelMatch = { fg = ui.accent, bold = true },
+    BlinkCmpLabelDeprecated = { fg = ui.fg_gutter, strikethrough = true },
+    BlinkCmpKindFunction = { fg = syn.green },
+    BlinkCmpKindMethod = { fg = syn.green },
+    BlinkCmpKindKeyword = { fg = syn.keyword },
+    BlinkCmpKindVariable = { fg = syn.fg },
+    BlinkCmpKindClass = { fg = syn.aqua },
+    BlinkCmpKindInterface = { fg = syn.aqua },
+    BlinkCmpKindStruct = { fg = syn.blue },
+    BlinkCmpKindConstant = { fg = syn.purple },
+    BlinkCmpKindSnippet = { fg = ui.gold },
+
+    -- Noice & Notify
+    NoiceCmdlinePopup = { fg = ui.fg, bg = ui.bg_alt },
+    NoiceCmdlinePopupBorder = { fg = ui.accent, bg = ui.bg_alt },
+    NoiceCmdlineIcon = { fg = ui.accent },
+    NotifyERRORBorder = { fg = ui.error },
+    NotifyERRORIcon = { fg = ui.error },
+    NotifyERRORTitle = { fg = ui.error, bold = true },
+    NotifyWARNBorder = { fg = ui.accent },
+    NotifyWARNIcon = { fg = ui.accent },
+    NotifyWARNTitle = { fg = ui.accent, bold = true },
+    NotifyINFOBorder = { fg = syn.blue },
+    NotifyINFOIcon = { fg = syn.blue },
+    NotifyINFOTitle = { fg = syn.blue, bold = true },
+
+    -- Flash & Trouble
+    FlashLabel = { fg = ui.bg, bg = ui.accent, bold = true },
+    FlashMatch = { fg = ui.fg, bg = ui.bg_selection },
+    FlashCurrent = { fg = ui.bg, bg = ui.gold, bold = true },
+    TroubleNormal = { fg = ui.fg, bg = ui.bg_alt },
+    TroubleCount = { fg = ui.bg, bg = ui.accent, bold = true },
+
+    -- mini.nvim (statusline & pick)
+    MiniStatuslineModeNormal = { fg = ui.bg, bg = ui.accent, bold = true },
+    MiniStatuslineModeInsert = { fg = ui.bg, bg = syn.green, bold = true },
+    MiniStatuslineModeVisual = { fg = ui.bg, bg = syn.purple, bold = true },
+    MiniStatuslineModeReplace = { fg = ui.bg, bg = ui.error, bold = true },
+    MiniStatuslineModeCommand = { fg = ui.bg, bg = ui.gold, bold = true },
+    MiniStatuslineDevinfo = { fg = ui.fg, bg = ui.bg_highlight },
+    MiniStatuslineFileinfo = { fg = ui.fg, bg = ui.bg_highlight },
+    MiniStatuslineFilename = { fg = ui.fg_muted, bg = ui.bg },
+    MiniPickBorder = { fg = ui.accent, bg = ui.bg_alt },
+    MiniPickNormal = { fg = ui.fg, bg = ui.bg_alt },
+    MiniPickMatchCurrent = { fg = ui.fg, bg = ui.bg_list, bold = true },
+
+    -- Dashboard & Alpha
+    DashboardHeader = { fg = ui.accent },
+    DashboardCenter = { fg = syn.blue },
+    DashboardShortcut = { fg = ui.gold },
+    DashboardFooter = { fg = syn.comment, italic = true },
+    AlphaHeader = { fg = ui.accent },
+    AlphaButtons = { fg = syn.blue },
+    AlphaShortcut = { fg = ui.gold },
+    AlphaFooter = { fg = syn.comment, italic = true },
+  }
 
   if type(opts.overrides) == "table" then
     for group, spec in pairs(opts.overrides) do
