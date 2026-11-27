@@ -109,6 +109,24 @@ M.polish_hl = {
     DiagnosticHint = { fg = ui.fg_muted },
   },
 
+  tbline = {
+    Tabline = { fg = ui.fg_gutter, bg = ui.bg },
+    TbFill = { bg = ui.bg },
+    TbBufOn = { fg = ui.fg, bg = ui.bg_highlight, bold = true },
+    TbBufOff = { fg = ui.fg_gutter, bg = ui.bg },
+    TbBufOnModified = { fg = ui.gold, bg = ui.bg_highlight, bold = true },
+    TbBufOffModified = { fg = ui.error, bg = ui.bg },
+    TbBufOnClose = { fg = ui.accent, bg = ui.bg_highlight },
+    TbBufOffClose = { fg = ui.fg_gutter, bg = ui.bg },
+    TbTabNewBtn = { fg = ui.fg, bg = ui.bg_highlight },
+    TbTabOn = { fg = ui.accent, bg = ui.bg_highlight, bold = true },
+    TbTabOff = { fg = ui.fg_gutter, bg = ui.bg },
+    TbTabCloseBtn = { fg = ui.bg, bg = ui.accent },
+    TBTabTitle = { fg = ui.bg, bg = ui.gold, bold = true },
+    TbThemeToggleBtn = { fg = ui.fg, bg = ui.bg_highlight, bold = true },
+    TbCloseAllBufsBtn = { fg = ui.bg, bg = ui.error, bold = true },
+  },
+
   treesitter = {
     ["@comment"] = { fg = syn.comment, italic = true },
     ["@variable"] = { fg = syn.fg },

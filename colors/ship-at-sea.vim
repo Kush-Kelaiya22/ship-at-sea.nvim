@@ -44,7 +44,7 @@ hi PmenuThumb     guibg=#6e625a ctermbg=242
 hi WildMenu       guifg=#070707 guibg=#f07e1b ctermfg=232 ctermbg=208 gui=bold cterm=bold
 hi StatusLine     guifg=#bfafa4 guibg=#070707 ctermfg=249 ctermbg=232 gui=NONE cterm=NONE
 hi StatusLineNC   guifg=#6e625a guibg=#070707 ctermfg=242 ctermbg=232 gui=NONE cterm=NONE
-hi TabLine        guifg=#bfafa4 guibg=#070707 ctermfg=249 ctermbg=232 gui=NONE cterm=NONE
+hi TabLine        guifg=#6e625a guibg=#070707 ctermfg=242 ctermbg=232 gui=NONE cterm=NONE
 hi TabLineFill    guibg=#070707 ctermbg=232
 hi TabLineSel     guifg=#eaeaea guibg=#231e1a ctermfg=255 ctermbg=235 gui=bold cterm=bold
 hi Directory      guifg=#7daea3 ctermfg=109 gui=bold cterm=bold
