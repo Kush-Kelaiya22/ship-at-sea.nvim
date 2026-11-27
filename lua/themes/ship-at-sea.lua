@@ -57,6 +57,8 @@ M.base_16 = {
 
 M.polish_hl = {
   defaults = {
+    Normal = { fg = "#eaeaea", bg = "#070707" },
+    MatchWord = { fg = "#f28e43", bg = "#604127", bold = true },
     CursorLine = { bg = "#231e1a" },
     CursorLineNr = { fg = "#f07e1b", bold = true },
     LineNr = { fg = "#6e625a" },
