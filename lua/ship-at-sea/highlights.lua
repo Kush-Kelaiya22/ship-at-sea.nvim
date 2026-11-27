@@ -149,6 +149,7 @@ function M.get(opts)
     ["@variable.builtin"] = { fg = syn.purple },
     ["@variable.parameter"] = { fg = syn.fg },
     ["@variable.member"] = { fg = syn.fg },
+    ["@variable.member.key"] = { fg = syn.fg },
     ["@property"] = { fg = syn.fg },
     ["@attribute"] = { fg = syn.yellow },
     ["@tag"] = { fg = syn.orange },

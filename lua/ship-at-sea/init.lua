@@ -14,25 +14,14 @@ function M.setup(opts)
   M._opts = vim.tbl_deep_extend("force", M._opts, opts or {})
 end
 
-function M.load()
-  if vim.g.colors_name then
-    vim.cmd("hi clear")
-  end
-
-  if vim.fn.exists("syntax_on") == 1 then
-    vim.cmd("syntax reset")
-  end
-
-  vim.o.termguicolors = true
-  vim.o.background = "dark"
-  vim.g.colors_name = "ship-at-sea"
-
+--- Apply all exact Ship at Sea highlight groups and terminal ANSI colors
+--- without clearing existing UI groups (safe to layer over NvChad/statuslines).
+function M.apply()
   local groups = highlights.get(M._opts)
   for group, spec in pairs(groups) do
     vim.api.nvim_set_hl(0, group, spec)
   end
 
-  -- Terminal ANSI colors from sailor-at-sea.json
   local t = palette.term
   local ansi = {
     t.black,
@@ -55,6 +44,22 @@ function M.load()
   for idx, hex in ipairs(ansi) do
     vim.g["terminal_color_" .. (idx - 1)] = hex
   end
+end
+
+function M.load()
+  if vim.g.colors_name then
+    vim.cmd("hi clear")
+  end
+
+  if vim.fn.exists("syntax_on") == 1 then
+    vim.cmd("syntax reset")
+  end
+
+  vim.o.termguicolors = true
+  vim.o.background = "dark"
+  vim.g.colors_name = "ship-at-sea"
+
+  M.apply()
 end
 
 function M.palette()
