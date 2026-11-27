@@ -74,7 +74,7 @@ function M.get(opts)
     SpecialComment = { fg = syn.comment, italic = comment_italic, bold = true },
     Constant = { fg = syn.purple },
     String = { fg = syn.yellow },
-    Character = { fg = syn.purple },
+    Character = { fg = syn.yellow },
     Number = { fg = syn.purple },
     Boolean = { fg = syn.purple },
     Float = { fg = syn.purple },

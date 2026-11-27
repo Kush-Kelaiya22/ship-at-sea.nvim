@@ -74,7 +74,7 @@ hi Comment        guifg=#928374 ctermfg=245 gui=italic cterm=italic
 hi SpecialComment guifg=#928374 ctermfg=245 gui=bold,italic cterm=bold,italic
 hi Constant       guifg=#d3869b ctermfg=175 gui=NONE cterm=NONE
 hi String         guifg=#d8a657 ctermfg=179 gui=NONE cterm=NONE
-hi Character      guifg=#d3869b ctermfg=175 gui=NONE cterm=NONE
+hi Character      guifg=#d8a657 ctermfg=179 gui=NONE cterm=NONE
 hi Number         guifg=#d3869b ctermfg=175 gui=NONE cterm=NONE
 hi Boolean        guifg=#d3869b ctermfg=175 gui=NONE cterm=NONE
 hi Float          guifg=#d3869b ctermfg=175 gui=NONE cterm=NONE
