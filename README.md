@@ -1,6 +1,6 @@
 # ship-at-sea.nvim
 
-A high-contrast, matte-black Neovim & **NvChad (`base46`)** colorscheme ported directly from **Sailor At Sea / Ship at Sea** (`rikkarth.ship-at-sea`) for VS Code.
+A high-contrast, matte-black Neovim colorscheme ported directly from **Sailor At Sea / Ship at Sea** (`rikkarth.ship-at-sea`) for VS Code. Works out of the box with **any Neovim plugin manager** (`lazy.nvim`, `packer.nvim`, `vim-plug`, `mini.deps`), **LazyVim**, **NvChad (`base46`)**, and **`lualine.nvim`**.
 
 ## Inspiration & Credits
 - **Sailor At Sea (VS Code)** by [rikkarth](https://github.com/rikkarth/ship-at-sea) — exact UI & syntax palette source
@@ -31,39 +31,9 @@ A high-contrast, matte-black Neovim & **NvChad (`base46`)** colorscheme ported d
 
 ---
 
-## NvChad (`base46`) Installation
+## Installation
 
-### 1. Add the plugin in `lua/plugins/init.lua`
-```lua
-{
-  "Kush-Kelaiya22/ship-at-sea.nvim",
-  lazy = false,
-  priority = 1000,
-},
-```
-
-### 2. Set the theme in `lua/chadrc.lua`
-```lua
-M.base46 = {
-  theme = "ship_at_sea",
-}
-```
-
-### 3. Sync & compile highlights in Neovim
-```vim
-:Lazy sync
-:lua require("base46").load_all_highlights()
-```
-
-> **Optional (`<leader>th` Theme Picker):** NvChad's theme picker (`nvchad.themes`) scans `base46/lua/base46/themes/` and `stdpath("config")/lua/themes/`. If you also want `ship_at_sea` to show up in `<leader>th`, create a 1-line shim at `lua/themes/ship_at_sea.lua` in your NvChad config:
-> ```lua
-> return require("themes.ship_at_sea")
-> ```
-
----
-
-## Standalone Neovim Installation (`lazy.nvim`)
-
+### `lazy.nvim` (Standalone Neovim)
 ```lua
 {
   "Kush-Kelaiya22/ship-at-sea.nvim",
@@ -78,4 +48,78 @@ M.base46 = {
     vim.cmd.colorscheme("ship-at-sea")
   end,
 }
+```
+
+### LazyVim
+```lua
+{
+  "Kush-Kelaiya22/ship-at-sea.nvim",
+  lazy = false,
+  priority = 1000,
+},
+{
+  "LazyVim/LazyVim",
+  opts = {
+    colorscheme = "ship-at-sea",
+  },
+}
+```
+
+### NvChad (`base46`)
+1. Add the plugin in `lua/plugins/init.lua`:
+   ```lua
+   {
+     "Kush-Kelaiya22/ship-at-sea.nvim",
+     lazy = false,
+     priority = 1000,
+   },
+   ```
+2. Set the theme in `lua/chadrc.lua`:
+   ```lua
+   M.base46 = {
+     theme = "ship_at_sea",
+   }
+   ```
+3. Sync & compile highlights in Neovim:
+   ```vim
+   :Lazy sync
+   :lua require("base46").load_all_highlights()
+   ```
+   *(Optional: to include `ship_at_sea` in `<leader>th`, add a 1-line file `lua/themes/ship_at_sea.lua` in your NvChad config returning `require("themes.ship_at_sea")`.)*
+
+### `packer.nvim`
+```lua
+use({
+  "Kush-Kelaiya22/ship-at-sea.nvim",
+  config = function()
+    require("ship-at-sea").setup()
+    vim.cmd.colorscheme("ship-at-sea")
+  end,
+})
+```
+
+### `vim-plug`
+```vim
+Plug 'Kush-Kelaiya22/ship-at-sea.nvim'
+" After plug#end():
+colorscheme ship-at-sea
+```
+
+### `mini.deps`
+```lua
+MiniDeps.add({ source = "Kush-Kelaiya22/ship-at-sea.nvim" })
+require("ship-at-sea").setup()
+vim.cmd.colorscheme("ship-at-sea")
+```
+
+---
+
+## `lualine.nvim`
+A native `lualine` theme is included:
+```lua
+require("lualine").setup({
+  options = {
+    theme = "ship-at-sea", -- or "auto"
+  },
+})
 ```
