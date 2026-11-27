@@ -2,13 +2,17 @@
 local M = {}
 
 M.ui = {
+  darker_bg = "#050505",
   bg = "#070707",
   bg_alt = "#0c0a09",
+  bg_elevated = "#14110e",
   bg_highlight = "#231e1a",
+  bg_subtle = "#2d2621",
   bg_selection = "#604127",
   bg_list = "#261B12",
   fg = "#eaeaea",
   fg_muted = "#bfafa4",
+  fg_soft = "#a8998a",
   fg_gutter = "#6e625a",
   fg_ignored = "#3f352d",
   accent = "#f07e1b",
@@ -27,8 +31,15 @@ M.syntax = {
   aqua = "#89b482",
   blue = "#7daea3",
   purple = "#d3869b",
+  dark_purple = "#b16286",
   fg = "#d4be98",
   comment = "#928374",
+}
+
+M.diff = {
+  add_bg = "#261f12",
+  change_bg = "#261b12",
+  delete_bg = "#261210",
 }
 
 M.term = {

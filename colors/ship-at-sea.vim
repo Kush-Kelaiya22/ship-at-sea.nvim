@@ -92,11 +92,6 @@ hi Include        guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
 hi Define         guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
 hi Macro          guifg=#d3869b ctermfg=175 gui=NONE cterm=NONE
 hi PreCondit      guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
-hi cPreProc       guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
-hi cPreCondit     guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
-hi cPreConditMatch guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
-hi cDefine        guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
-hi cInclude       guifg=#ea6962 ctermfg=167 gui=NONE cterm=NONE
 hi Type           guifg=#7daea3 ctermfg=109 gui=NONE cterm=NONE
 hi StorageClass   guifg=#e78a4e ctermfg=173 gui=NONE cterm=NONE
 hi Structure      guifg=#e78a4e ctermfg=173 gui=NONE cterm=NONE

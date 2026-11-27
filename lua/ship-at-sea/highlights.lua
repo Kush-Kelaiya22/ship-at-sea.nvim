@@ -119,8 +119,6 @@ function M.get(opts)
     ["@keyword.exception"] = { fg = syn.keyword },
     ["@keyword.operator"] = { fg = syn.orange },
     ["@keyword.import"] = { fg = syn.aqua },
-    ["@keyword.import.c"] = { fg = syn.keyword },
-    ["@keyword.import.cpp"] = { fg = syn.keyword },
     ["@keyword.storage"] = { fg = syn.orange },
     ["@keyword.directive"] = { fg = syn.keyword },
     ["@keyword.directive.define"] = { fg = syn.keyword },
@@ -207,9 +205,9 @@ function M.get(opts)
     DiagnosticUnderlineHint = { sp = ui.fg_muted, undercurl = true },
 
     -- Git & Diff
-    DiffAdd = { fg = ui.gold, bg = "#261f12" },
-    DiffChange = { fg = ui.accent, bg = "#261b12" },
-    DiffDelete = { fg = ui.error, bg = "#261210" },
+    DiffAdd = { fg = ui.gold, bg = p.diff.add_bg },
+    DiffChange = { fg = ui.accent, bg = p.diff.change_bg },
+    DiffDelete = { fg = ui.error, bg = p.diff.delete_bg },
     DiffText = { fg = ui.fg, bg = ui.bg_selection },
     Added = { fg = ui.gold },
     Changed = { fg = ui.accent },
